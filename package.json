@@ -1,0 +1,46 @@
+{
+  "name": "provider-sync-pi",
+  "version": "0.1.0",
+  "description": "Interactive /provider-sync command for pi: manage providers and model lists in models.json with a timestamped backup and a git-style diff for every edit.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Shahriar Yazdipour",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "models.json",
+    "providers"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yazdipour/provider-sync-pi.git"
+  },
+  "homepage": "https://github.com/yazdipour/provider-sync-pi#readme",
+  "bugs": {
+    "url": "https://github.com/yazdipour/provider-sync-pi/issues"
+  },
+  "files": [
+    "index.ts",
+    "core.ts",
+    "diff.ts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
